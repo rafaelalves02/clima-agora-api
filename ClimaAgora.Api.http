@@ -1,0 +1,6 @@
+@ClimaAgora.Api_HostAddress = http://localhost:5206
+
+GET {{ClimaAgora.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
